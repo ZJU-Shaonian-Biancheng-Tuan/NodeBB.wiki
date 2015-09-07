@@ -1,1 +1,1 @@
-@ZJU Shaonian Biancheng Tuan, aka snbct.org
+@ZJU Shaonian Biancheng Tuan, aka http://snbct.org
